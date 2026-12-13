@@ -1,0 +1,17 @@
+# secrets and local environment
+.env
+.venv/
+.vscode/
+__pycache__/
+.DS_Store
+
+# licensed or large data (CRSP/Compustat via WRDS cannot be redistributed)
+data/raw/wrds/
+data/raw/french/
+data/processed/
+
+# copyrighted paper and slide-prep material
+*.pdf
+!output/writeup_package/Replication_differences_from_paper.pdf
+!output/figures/*.pdf
+output/slides_handoff/

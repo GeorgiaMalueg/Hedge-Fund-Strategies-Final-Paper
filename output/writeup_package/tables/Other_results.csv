@@ -1,0 +1,3 @@
+Result,Ours,Paper,Notes
+"Adding-up slope, eq. (13): avg return in month m on sum of other 11 months",−0.054,−0.057 (simulated perfect reversal: −0.061),"Stocks with 10+ years of data, returns demeaned across stocks, 1963–2016"
+"Large-cap ANN (big-stock half of the ANN 2x3 sort), % per month",0.62 (t 5.99),not reported,Our addition; same construction as Vic's large-cap ANN

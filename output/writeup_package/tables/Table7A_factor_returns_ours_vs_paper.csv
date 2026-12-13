@@ -1,0 +1,9 @@
+Factor,Name,Mean % – ours,Mean % – paper,SD % – ours,SD % – paper,t – ours,t – paper
+MKTRF,Market,0.52,0.52,4.41,4.41,3.00,3.00
+SMB,Size,0.22,0.23,3.07,3.08,1.84,1.86
+HML,Value,0.38,0.38,2.81,2.82,3.47,3.46
+UMD,Momentum,0.66,0.66,4.21,4.21,4.02,4.02
+LTREV,Long-term reversal,0.29,0.29,2.49,2.49,2.94,2.95
+ANN,Seasonality,0.61,0.61,1.86,1.85,8.38,8.37
+NANN,Seasonal reversal,0.45,0.45,2.33,2.33,4.87,4.89
+AMN,Annual - Non-annual,0.67,0.67,1.71,1.71,9.91,9.93

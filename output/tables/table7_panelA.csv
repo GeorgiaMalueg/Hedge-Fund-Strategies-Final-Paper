@@ -1,0 +1,9 @@
+factor,name,mean,sd,t,months
+MKTRF,Market,0.5209,4.4136,3.0046,648
+SMB,Size,0.2215,3.068,1.8377,648
+HML,Value,0.383,2.8089,3.4709,648
+UMD,Momentum,0.6649,4.2066,4.0233,648
+LTREV,Long-term reversal,0.2875,2.488,2.942,648
+ANN,Seasonality,0.6109,1.8567,8.3755,648
+NANN,Seasonal reversal,0.4456,2.33,4.8687,648
+AMN,Annual - Non-annual,0.6658,1.7104,9.909,648
