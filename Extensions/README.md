@@ -17,6 +17,14 @@ Results and discussion are in `notebooks/extensions.ipynb` (141 cells), generate
 `scripts/notebook_discussion.py`. Rerun the builder after changing any results. The notebook is a results record, not a
 deliverable. **Next step: the presentation deck (20 minutes), built from the write-up.**
 
+**What's in the submission (GitHub `Extensions/` folder):**
+| Item | Contents |
+|---|---|
+| `notebooks/extensions.ipynb` | All extension results with discussion; the write-up at the top summarizes the findings |
+| `paper_figures/` | Figures for the paper, named by finding and notebook section (e.g. `..._NB2.2.png`) |
+| `slide_figures/` | Figures used in the slides (made by `scripts/fig_*.py`) |
+| `scripts/` | All code: data pulls, factor construction, each extension, the notebook builder |
+
 | Task | Status |
 |---|---|
 | Setup: Massive checks, data pulls, ticker matching | ✅ Done (notebook Section 0) |
