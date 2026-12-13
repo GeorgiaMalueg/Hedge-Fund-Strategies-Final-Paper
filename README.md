@@ -1,10 +1,19 @@
-# Replication: Keloharju, Linnainmaa & Nyberg (2021)
+# Return seasonalities: replication and extensions of Keloharju, Linnainmaa & Nyberg (2021)
 
-Code for the replication part of our FIN 572 (Hedge Funds) final paper. The paper being replicated is Keloharju, Linnainmaa and Nyberg (2021), "Are Return Seasonalities Due to Risk or Mispricing? Evidence from Seasonal Reversals," *Review of Financial Studies*. Replication by Georgia Malueg.
+FIN 572 (Hedge Funds) final project. Team: Christine Anagnos, Georgia Malueg, Victoria Liando.
+
+Paper: Keloharju, Linnainmaa and Nyberg (2021), "Are Return Seasonalities Due to Risk or Mispricing? Evidence from Seasonal Reversals," *Journal of Financial Economics* 139, 138–161.
+
+| Part | Where | Author |
+|---|---|---|
+| Replication | `src/`, `output/`, `data/reference/` (this README) | Georgia Malueg |
+| Extensions | `Extensions/` (see `Extensions/README.md`) | Victoria Liando |
+
+## Replication
 
 The code reproduces KLN Figures 1 (Panel A) and 4 and Tables 1, 2, 3, 5 (Panel A) and 7, plus the Equation 13 adding-up slope. The sample is January 1963 to December 2016, as in the paper. It covers common stocks (share codes 10 and 11) listed on NYSE, Amex and Nasdaq, with CRSP delisting returns.
 
-## Data
+### Data
 
 CRSP and Compustat data come from WRDS and cannot be shared, so `data/raw/wrds/` and `data/processed/` are not in this repository. The download scripts rebuild them for anyone with a WRDS account.
 
@@ -13,7 +22,7 @@ The repository does include:
 - `data/reference/`: the published numbers from KLN's tables, typed in from the paper, plus Figure 4 digitized from the published chart. These are used for the "ours vs paper" comparisons.
 - `data/raw/french_2020/` and `data/raw/french_2017/`: archived Ken French factor and 48-industry files, retrieved from the Internet Archive. French rebuilds these files every year. The May 2020 version matches the paper best. `data/raw/ARCHIVED_FRENCH_FILES.md` explains how each version was chosen.
 
-## Setup
+### Setup
 
 ```
 python -m venv .venv
@@ -22,7 +31,7 @@ python -m venv .venv
 
 The WRDS scripts ask for your WRDS password at run time and never store it. To skip the username prompt, put `WRDS_USERNAME=<username>` in a `.env` file.
 
-## Run order
+### Run order
 
 | Step | Script | Output |
 |---|---|---|
@@ -43,7 +52,7 @@ The WRDS scripts ask for your WRDS password at run time and never store it. To s
 - `digitize_paper_fig4.py` reads the published Figure 4 so it can be compared numerically.
 - `table2_checks.py` and `table3_sweep.py` test alternative window and sample rules against the published numbers.
 
-## Results
+### Results
 
 The finished results are in `output/`. `output/writeup_package/README.txt` lists every figure and table, how close each is to the paper, and the choices the paper leaves unstated. In short:
 
