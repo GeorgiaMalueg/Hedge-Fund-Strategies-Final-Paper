@@ -5,7 +5,7 @@ FIN 572 (Hedge Funds) final project. Team: Christine Anagnos, Georgia Malueg, Vi
 Paper: Keloharju, Linnainmaa and Nyberg (2021), "Are Return Seasonalities Due to Risk or Mispricing? Evidence from Seasonal Reversals," *Journal of Financial Economics* 139, 138–161.
 
 | Part | Where |
-|---|---|---|
+|---|---|
 | Replication | `src/`, `output/`, `data/reference/` (this README) |
 | Extensions | `Extensions/` (see `Extensions/README.md`) | 
 
